@@ -29,7 +29,8 @@
     data: () => ({
         photosItems: [{title: 'Vietnam', image: 'vietnam.jpg', path: '/vietnam'},
         {title: 'Mayako', image: 'mayako.jpg', path: '/mayako'},
-        {title: 'Music Village', image: 'music_village.jpg', path: '/music-village'}
+        {title: 'Music Village', image: 'music_village.jpg', path: '/music-village'},
+        {title: 'Portugal', image: 'portugal.jpg', path: '/portugal'}
         ] as PhotosItem[]
     }),
     methods: {

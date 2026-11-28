@@ -8,6 +8,7 @@ const Mayako = () => import('@/views/Mayako.vue')
 const MusicVillage = () => import('@/views/MusicVillage.vue')
 const Experiments = () => import('@/views/Experiments.vue')
 const Current = () => import('@/views/Current.vue')
+const Portugal = () => import('@/views/Portugal.vue')
 
 const router = createRouter({
   history: createWebHistory(),
@@ -37,6 +38,10 @@ const router = createRouter({
       path: '/ceramics/current',
       name: 'current',
       component: Current
+    }, {
+      path: '/portugal',
+      name: 'portugal',
+      component: Portugal
     }, {
       path: "/:pathMatch(.*)*",
       name: 'Error',

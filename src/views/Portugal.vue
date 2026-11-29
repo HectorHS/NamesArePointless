@@ -1,7 +1,7 @@
 <template>
   <div class="px-base mt-10">
     <div class="flex justify-between mt-10">
-      <h2 class="">Music village - 2018</h2>
+      <h2 class="">Portugal - 2026</h2>
       <a class="button" href="/">< return</a>
     </div>
     <img class="photo" src="/images/photos/portugal/01.jpg" />
